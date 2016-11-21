@@ -11,9 +11,10 @@ Begin by checking the parts list and identifying your components. You should not
 
 After waiting a couple of minutes for the iron to reach max temperature you can begin by soldering the resistors R1 and R2. Put the resistors through the board and bend their leads slightly so they don't fall off while you are soldering them.
 
--- | -- | --
-R1 | 150 Ω | Brown - Green - Brown - Gold
-R2 | 1 kΩ | Brown - Black - Black - Brown - Gold
+| Reference   | Value | Colors |
+| --- | ---   | --- |
+| R1  | 150 Ω | Brown - Green - Brown - Gold |
+| R2  | 1 kΩ  | Brown - Black - Black - Brown - Gold |
 
 ### 3. Solder the WiFi Module
 
@@ -31,14 +32,15 @@ Place and solder the screw terminals to the board. Depanding on the parts you bu
 
 You should now solder the capacitors, be careful because they are seven of them and they are of different values. Electrolytic capacitors have markings indicating their polarity, make sure these marking match the ones on the PCB. [Electrolytic capacitors don't like it when they are connected backwards](https://www.youtube.com/watch?v=sW0a9d_vWoc).
 
--- | --
-C1 | 220μF
-C2 | 10μF
-C3 | 10nF
-C4 | 100nF
-C5 | 10μF
-C6 | 10nF
-C7 | 100nF
+| Reference | Value |
+| ---       | ---   |
+| C1        | 220μF |
+| C2        | 10μF  |
+| C3        | 10nF  | 
+| C4        | 100nF |
+| C5        | 10μF  |
+| C6        | 10nF  |
+| C7        | 100nF |
 
 ### 7. Sensor pin headers
 
