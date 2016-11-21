@@ -1,6 +1,3 @@
-# hackAIR Wiki
-## Sensor hookup guide
-
 Below you can find information on how to connect the supported sensors to the Arduino.
 
 ### DFRobot PM2.5
