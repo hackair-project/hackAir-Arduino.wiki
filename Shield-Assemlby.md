@@ -1,6 +1,3 @@
-# hackAIR Wiki
-## Arduino Shield Assembly
-
 This article will guide you through the assembly of the hackAIR WiFi Arduino Shield. If you are not familiar with soldering, we suggest following [this](https://learn.adafruit.com/adafruit-guide-excellent-soldering) guide to get started quickly.
 
 ### 1. Identify the components
