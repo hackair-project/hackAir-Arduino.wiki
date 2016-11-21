@@ -11,6 +11,10 @@ Begin by checking the parts list and identifying your components. You should not
 
 After waiting a couple of minutes for the iron to reach max temperature you can begin by soldering the resistors R1 and R2. Put the resistors through the board and bend their leads slightly so they don't fall off while you are soldering them.
 
+-- | -- | --
+R1 | 150 Ω | Brown - Green - Brown - Gold
+R2 | 1 kΩ | Brown - Black - Black - Brown - Gold
+
 ### 3. Solder the WiFi Module
 
 You should either have an ESP-01 module or an ESP-12 module. Functionally they are identical but they have different footprints therefore are soldered at different places. *You should solder only one module!* For both modules, the antenna should be to the right of the board.
@@ -23,4 +27,31 @@ Now can now solder the IC socket next to the WiFi module. If you have trouble ho
 
 Place and solder the screw terminals to the board. Depanding on the parts you buy, you might have to combine a 2-port screw terminal with a 3-port one to create a 5-port. Since these parts have fat leads and a lot of metal make sure you apply sufficient heat with the soldering iron.
 
-### 6.
+### 6. Solder the capacitors
+
+You should now solder the capacitors, be careful because they are seven of them and they are of different values. Electrolytic capacitors have markings indicating their polarity, make sure these marking match the ones on the PCB. [Electrolytic capacitors don't like it when they are connected backwards](https://www.youtube.com/watch?v=sW0a9d_vWoc).
+
+-- | --
+C1 | 220μF
+C2 | 10μF
+C3 | 10nF
+C4 | 100nF
+C5 | 10μF
+C6 | 10nF
+C7 | 100nF
+
+### 7. Sensor pin headers
+
+Next to the screw terminals there are pin headers for connecting sensors. They are electrically identical so if you don't plan on using them, you can skip this step. Use male or female headers accoarding to your preferences.
+
+### 8. Voltage regulator
+
+Soldering the voltage regulator might be tricky since it's a large part and it might not be easy to position it correctly. Take care that the metal tab faces the WiFi module.
+
+### 9. Arduino Shield headers
+
+Finally, you can solder the shield headers. These are tricky to position straight, make sure they are not at a big angle because then the shield wouldn't fit on top of the Arduino board.
+
+### 10. Isolate the Arduino USB connector
+
+The pins from the screw terminals might touch the USB port of the Arduino board and short. This can be potentially dangerous so make sure you isolate the top of the USB port. A piece of electrical tape will do just fine.
