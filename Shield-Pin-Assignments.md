@@ -1,6 +1,3 @@
-# HackAIR Wiki
-## Shield Pin Assignments
-
 | Screw terminal | Arduino Pin | Purpose |
 | --- | --- | --- |
 | Serial RX | 8 | Software serial for sensors |
