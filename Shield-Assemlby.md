@@ -1,10 +1,29 @@
+[[ images/assembly/00-finished.jpg ]]
+
 This article will guide you through the assembly of the hackAIR WiFi Arduino Shield. If you are not familiar with soldering, we suggest following [this](https://learn.adafruit.com/adafruit-guide-excellent-soldering) guide to get started quickly.
 
 ### 1. Identify the components
 
-Begin by checking the parts list and identifying your components. You should note that not all capacitors look the same so you might have different components. [This](https://learn.sparkfun.com/tutorials/capacitors) is an excellent tutorial to learn the basics about capacitors and how to identify them. You should also power up your soldering iron now so it heats up.
+[[ images/assembly/01-bom.jpg ]]
+
+Begin by checking the parts list and identifying your components.
+
+| Mark | Part | Description |
+| ---  | ---  | --- |
+| A | WiFi Shield PCB | The shield PCB, you can either make this yourself using the schematic from the repository or order from a manufacturer. PCBs are also available from [OSHPark](https://oshpark.com/shared_projects/0MF7hVlR). |
+| B & C | WiFi Module | You will need one ESP WiFi module. The shield is compatible with ESP-01, ESP-12 and ESP-12E modules with at least 512K of flash. You need only one, the shield just has space for both sizes. |
+| D | SN74LVC245 | This IC shifts down the 5V voltages used by the Arduino to the 3.3V used by the WiFi module. |
+| E | Screw terminals | You need a two-port, a three-port and a five-port screw terminal. You can combine a two-port with a three-port to create a five-port. These are optional if you prefer pins or soldering wires |
+| F | LD1117-3V3 | A 3.3V voltage regulator for the WiFi module and sensors. |
+| G | ZVN4206A | N-Channel MOSFET for turning off sensor power. |
+| H | Capacitors | The shield requires a variety of capacitors, look at section 6. |
+| I | Resistors | You will need one `150Ω` and one `1kΩ`. |
+
+You should note that not all capacitors look the same so you might have different components. [This](https://learn.sparkfun.com/tutorials/capacitors) is an excellent tutorial to learn the basics about capacitors and how to identify them. You should also power up your soldering iron now so it heats up.
 
 ### 2. Solder resistors
+
+[[ images/assembly/02-resistor-R2.jpg ]]
 
 After waiting a couple of minutes for the iron to reach max temperature you can begin by soldering the resistors R1 and R2. Put the resistors through the board and bend their leads slightly so they don't fall off while you are soldering them.
 
@@ -12,6 +31,9 @@ After waiting a couple of minutes for the iron to reach max temperature you can 
 | --- | ---   | --- |
 | R1  | 150 Ω | Brown - Green - Brown - Gold |
 | R2  | 1 kΩ  | Brown - Black - Black - Brown - Gold |
+
+[[ images/assembly/02-resistor-R1.jpg ]]
+[[ images/assembly/02-resistor-solder.jpg ]]
 
 ### 3. Solder the WiFi Module
 
