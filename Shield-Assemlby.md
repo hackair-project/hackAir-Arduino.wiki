@@ -54,3 +54,7 @@ Finally, you can solder the shield headers. These are tricky to position straigh
 ### 10. Isolate the Arduino USB connector
 
 The pins from the screw terminals might touch the USB port of the Arduino board and short. This can be potentially dangerous so make sure you isolate the top of the USB port. A piece of electrical tape will do just fine.
+
+### 11. Program your node
+
+The shield is now complete and should be ready to use. Make a last inspection to make sure there aren't any accidental solder bridges and then proceed to the next [guide](https://github.com/ee-ttss/hackAIR-Arduino/wiki/Create-a-node-with-the-WiFi-shield) to program your node.
