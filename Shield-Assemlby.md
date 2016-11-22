@@ -37,17 +37,29 @@ After waiting a couple of minutes for the iron to reach max temperature you can 
 
 ### 3. Solder the WiFi Module
 
+[[ images/assembly/03-esp-hand.jpg ]]
+
 You should either have an ESP-01 module or an ESP-12 module. Functionally they are identical but they have different footprints therefore are soldered at different places. *You should solder only one module!* For both modules, the antenna should be to the right of the board.
+
+[[ images/assembly/03-esp-ready.jpg ]]
 
 ### 4. Solder the IC socket
 
+[[ images/assembly/04-ic-solder.jpg ]]
+
 Now can now solder the IC socket next to the WiFi module. If you have trouble holding it in place, you can use some paper tape. After soldering it, insert the level shifting IC into the socket. Be careful, the notch must face upwards (pin 1).
 
+[[ images/assembly/04-ic-ready.jpg ]]
+
 ### 5. Solder the screw terminals
+
+[[ images/assembly/05-screw.jpg ]]
 
 Place and solder the screw terminals to the board. Depanding on the parts you buy, you might have to combine a 2-port screw terminal with a 3-port one to create a 5-port. Since these parts have fat leads and a lot of metal make sure you apply sufficient heat with the soldering iron.
 
 ### 6. Solder the capacitors
+
+[[ images/assembly/06-cap-elec.jpg ]]
 
 You should now solder the capacitors, be careful because they are seven of them and they are of different values. Electrolytic capacitors have markings indicating their polarity, make sure these marking match the ones on the PCB. [Electrolytic capacitors don't like it when they are connected backwards](https://www.youtube.com/watch?v=sW0a9d_vWoc).
 
@@ -61,11 +73,19 @@ You should now solder the capacitors, be careful because they are seven of them 
 | C6        | 10nF  |
 | C7        | 100nF |
 
+[[ images/assembly/06-cap-ready.jpg ]]
+
 ### 7. Sensor pin headers
+
+[[ images/assembly/07-pins-cut.jpg ]]
 
 Next to the screw terminals there are pin headers for connecting sensors. They are electrically identical so if you don't plan on using them, you can skip this step. Use male or female headers accoarding to your preferences.
 
+[[ images/assembly/07-pins-ready.jpg ]]
+
 ### 8. Voltage regulator
+
+[[ images/assembly/09-ready.jpg ]]
 
 Soldering the voltage regulator might be tricky since it's a large part and it might not be easy to position it correctly. Take care that the metal tab faces the WiFi module.
 
