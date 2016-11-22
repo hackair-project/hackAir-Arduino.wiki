@@ -4,3 +4,4 @@
 * Advanced
   * [Shield Pin Assignments](https://github.com/ee-ttss/hackAIR-Arduino/wiki/Shield-Pin-Assignments)
   * [Sensor Hookup Guide](https://github.com/ee-ttss/hackAIR-Arduino/wiki/Sensor-Hookup-Guide)
+  * [Library Documentation](https://github.com/ee-ttss/hackAIR-Arduino/wiki/Library-Documentation)
