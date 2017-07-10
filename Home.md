@@ -1,3 +1,3 @@
 [[ images/logo.png ]]
 
-Welcome to the hackAIR-Arduino wiki! On the sidebar to the right you will finds links to various helpful articles about this project.
+**The Wiki is currently hosted [here](https://hackair-project.github.io/hackAir-Arduino/general/).** This page is an archive for information about the unsupported version 1 WiFi shield.
